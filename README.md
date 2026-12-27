@@ -121,20 +121,22 @@ graph TD
 
 ```text
 Car-Price-Predictor/
-│
+├── data/
+│   ├── Cleaned_car.csv
+│   └── quikr_car.csv
+├── models/
+│   └── LinearRegressionModel.pkl
+├── notebooks/
+│   └── car-prediction.ipynb
 ├── static/
 │   └── css/
 │       └── style.css
-│
 ├── templates/
 │   └── index.html
-│
+├── .gitignore
 ├── application.py
-├── car-prediction.ipynb
-├── quikr_car.csv
-├── Cleaned_car.csv
-├── LinearRegressionModel.pkl
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## 🚀 Installation and Setup
