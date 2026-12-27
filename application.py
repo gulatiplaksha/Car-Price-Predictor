@@ -4,9 +4,14 @@ import pickle
 import numpy as np
 
 app = Flask(__name__)
+from pathlib import Path
 
-model = pickle.load(open("LinearRegressionModel.pkl", "rb"))
-car = pd.read_csv("Cleaned_car.csv")
+BASE_DIR = Path(__file__).resolve().parent
+
+with open(BASE_DIR / "models" / "LinearRegressionModel.pkl", "rb") as file:
+    model = pickle.load(file)
+
+car = pd.read_csv(BASE_DIR / "data" / "Cleaned_car.csv")
 
 @app.route('/')
 def index():
