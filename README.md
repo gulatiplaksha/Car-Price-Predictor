@@ -97,14 +97,13 @@ The reported score represents the best observed result and may overestimate perf
 ## 🏗️ Project Architecture
 
 ```mermaid
-flowchart TD
-    A[User enters car details] --> B[Web Interface]
+graph TD
+    A[User Input] --> B[Web Interface]
     B --> C[Flask Backend]
-    C --> D[Preprocessing Pipeline]
-    D --> E[One-Hot Encoding]
-    E --> F[Linear Regression Model]
-    F --> G[Predicted Car Price]
-    G --> H[Display Result]
+    C --> D[Data Preprocessing]
+    D --> E[Linear Regression Model]
+    E --> F[Price Prediction]
+    F --> G[Display Result]
 ```
 
 ## 📁 Project Structure
