@@ -4,6 +4,17 @@ An end-to-end Machine Learning web application that estimates the resale price o
 
 The application provides an interactive interface where users can enter car details and receive an estimated selling price in Indian Rupees (₹).
 
+## 📸 Application Preview
+
+### Homepage
+<img width="543" height="458" alt="homepage png" src="https://github.com/user-attachments/assets/0d14e5fe-8668-4264-9cb1-a1821b05380e" />
+
+
+### Price Prediction Result
+<img width="549" height="453" alt="prediction png" src="https://github.com/user-attachments/assets/95709781-44c8-449b-b9f7-b40c782338f4" />
+
+
+
 ## 📌 Project Overview
 
 Determining the resale value of a used car can be challenging because multiple factors influence its price, including the manufacturer, model, purchase year, fuel type and distance travelled.
